@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>frana00 · Desarrollo web</title>
+<meta name="description" content="Desarrollé un CRM veterinario que integra fichas clínicas, presupuestos y cobros. También creo sistemas autoadministrables y sitios en WordPress.">
+<link rel="icon" href="../marca.svg">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body id="inicio" class="desarrollo">
+<a class="saltar" href="#proyectos">Ir a los proyectos</a>
+<div class="cielo"><div class="paisaje" aria-hidden="true"></div>
+<header class="ancho"><a class="marca" href="../index.html" aria-label="frana00, inicio"><img src="../marca.svg" width="32" height="32" alt="">frana00</a>
+<nav aria-label="Principal"><a class="nav-inicio" href="../index.html">Inicio</a><a href="../datos/index.html">Datos</a><a href="../desarrollo/index.html" aria-current="page">Desarrollo</a><a class="acerca" href="../index.html#sobre-mi">Sobre mí</a><a class="contacto" href="https://www.linkedin.com/in/mariaillanes/" target="_blank" rel="noopener">LinkedIn ↗</a></nav></header>
+<section class="portada ancho">
+<div class="intro"><h1>Desarrollo web</h1>
+<p class="bajada">Desarrollé un CRM veterinario que integra fichas clínicas, presupuestos y cobros. También creo sistemas autoadministrables y sitios en WordPress.</p>
+<div class="acciones"><a class="boton" href="#crm">Explorar el CRM <span>↓</span></a><a href="https://github.com/frana00" target="_blank" rel="noopener">GitHub ↗</a></div>
+</div>
+<div class="red" aria-hidden="true">
+<svg viewBox="0 0 440 190" fill="none"><g stroke="#fff5d5" stroke-opacity=".65" stroke-dasharray="3 5"><path d="M22 95L143 29L253 113L398 47M22 95L148 167L253 113L393 157M143 29L398 47M143 29L148 167"/></g>
+<g fill="#fff8d9"><circle cx="22" cy="95" r="5"/><circle cx="143" cy="29" r="4"/><circle cx="148" cy="167" r="4"/><circle cx="253" cy="113" r="5"/><circle cx="398" cy="47" r="4"/><circle cx="393" cy="157" r="4"/></g>
+<g stroke="#fff8d9" opacity=".7"><circle cx="22" cy="95" r="13"/><circle cx="253" cy="113" r="15"/></g></svg></div>
+</section>
+<div class="leyenda ancho"><button id="pausa"><span>Ⅱ</span> Pausar movimiento</button><a href="#sistemas">Otras aplicaciones ↓</a></div></div>
+<main>
+<section id="crm" class="ancho caso">
+<div class="texto"><h2>CRM veterinario</h2>
+<p>Desarrollé una aplicación web para la gestión de una clínica veterinaria. El equipo puede consultar el historial de cada mascota, registrar la evolución clínica y preparar presupuestos y vouchers de cobro.</p>
+<div class="stack">React · TypeScript · Supabase · PostgreSQL</div>
+<p class="nota-crm">Estas capturas muestran los componentes originales abiertos en local, sin conexión a la clínica. Los formularios están vacíos y los importes en cero corresponden a la ausencia de registros.</p></div>
+<div class="pantallas"><fieldset><legend>Vistas del CRM</legend>
+<label><input type="radio" name="vista" value="inicio" checked>Panel</label>
+<label><input type="radio" name="vista" value="ficha">Ficha clínica</label>
+<label><input type="radio" name="vista" value="presupuesto">Presupuesto</label>
+<label><input type="radio" name="vista" value="voucher">Voucher</label>
+</fieldset>
+<figure class="vista-inicio"><button type="button" aria-label="Ampliar vista de panel"><img src="img/crm/inicio.png" alt="Acciones rápidas, estado del mes, resumen financiero y última actividad"><span>Ampliar ⤢</span></button>
+<figcaption>El panel da acceso a fichas, vouchers, órdenes, consentimientos, recetas y disponibilidad. El resumen financiero agrupa los vouchers por estado y muestra los abonos parciales.</figcaption></figure>
+<figure class="vista-ficha"><button type="button" aria-label="Ampliar vista de ficha clínica"><img src="img/crm/ficha.png" alt="Formulario Nueva ficha clínica con fecha, evolución, dictado, servicios y opción de guardar sin voucher"><span>Ampliar ⤢</span></button>
+<figcaption>La ficha permite escribir o dictar la evolución y conservar un borrador en el dispositivo. La opción «Guardar solo registro clínico» permite documentar la atención sin generar un voucher.</figcaption></figure>
+<figure class="vista-presupuesto"><button type="button" aria-label="Ampliar vista de presupuesto"><img src="img/crm/presupuesto.png" alt="Formulario de presupuesto con selector de servicios, notas y opción de plantilla"><span>Ampliar ⤢</span></button>
+<figcaption>El equipo puede importar una plantilla, elegir los servicios y añadir notas. También puede guardar el presupuesto como plantilla para reutilizarlo.</figcaption></figure>
+<figure class="vista-voucher"><button type="button" aria-label="Ampliar vista de voucher"><img src="img/crm/voucher.png" alt="Formulario de nuevo voucher de cobro con importación desde presupuesto y descuento global"><span>Ampliar ⤢</span></button>
+<figcaption>El voucher se puede crear desde un presupuesto. Cada servicio admite una mascota y una fecha distintas para consolidar varios servicios en un solo cobro.</figcaption></figure>
+<dialog aria-label="Vista ampliada del CRM"><form method="dialog"><button>Cerrar ×</button></form></dialog></div>
+<div class="decisiones">
+<div><h3>Agenda e informes</h3><p>El módulo de agenda permite revisar las citas de Google Calendar y cotejarlas con los registros de la clínica. Los informes semanales incluyen una lista de comprobación para imprimir.</p></div>
+<div><h3>Registro clínico</h3><p>Al guardar una ficha con servicios, la aplicación envía los datos clínicos y los servicios en una sola operación. Usa una clave para identificar los reintentos de guardado y evitar duplicados.</p></div>
+<div><h3>Seguimiento de cobros</h3><p>El panel distingue lo pendiente de meses anteriores y los abonos recibidos este mes por vouchers previos. En un ejercicio aparte exploré los cierres mensuales con datos ficticios.</p><a href="../datos/index.html#cobros">Ver simulación independiente →</a></div>
+</div>
+</section>
+<aside class="ancho prisma" id="prismaweb" aria-label="PrismaWeb">
+<img src="img/prismaweb.svg" width="724" height="124" alt="PrismaWeb">
+<div><p class="micro">Desarrollo independiente</p>
+<p>En PrismaWeb desarrollo sitios a medida para profesionales y pequeñas empresas. Dos ejemplos de este trabajo son el catálogo de <a href="#matitas">Matitas</a> y el sitio de <a href="#illanesvera">Illanes &amp; Vera</a>.</p></div>
+<a class="prisma-sitio" href="https://prismaweb.cl/" target="_blank" rel="noopener">Conocer PrismaWeb ↗</a>
+</aside>
+<section id="proyectos" class="ancho">
+<div class="titulo"><h2>Sitios y gestores de contenido</h2><span class="micro">05 proyectos</span></div>
+<div class="proyectos"><article id="matitas">
+<div class="texto"><p class="micro">Sistema autoadministrable a medida</p><h3>Matitas</h3>
+<p>Desarrollé un catálogo de plantas y accesorios que el equipo puede administrar desde el teléfono. Permite subir fotos, ordenar productos y cambiar su disponibilidad. La venta se coordina por WhatsApp o Instagram.</p><div class="stack">Next.js · TypeScript · Supabase</div>
+<p class="privacidad">Panel renderizado en local sin registros ni datos de acceso.</p>
+<div class="links"><a href="https://matitas.cl/" target="_blank" rel="noopener">Ver catálogo ↗</a></div></div>
+<div class="pantallas gestion"><fieldset><legend>Vistas de Matitas</legend>
+<label><input type="radio" name="vista-matitas" value="inicio" checked>Panel</label>
+<label><input type="radio" name="vista-matitas" value="producto">Producto</label>
+<label><input type="radio" name="vista-matitas" value="categoria">Categoría</label>
+<label><input type="radio" name="vista-matitas" value="web">Sitio web</label>
+</fieldset>
+<figure class="vista-inicio"><button type="button" aria-label="Ampliar Panel de Matitas"><img src="img/matitas/inicio.png" alt="Panel de Matitas con accesos rápidos y estado del sitio" loading="lazy"><span>Ampliar ⤢</span></button>
+<figcaption>Desde el panel se pueden crear productos, incorporar publicaciones de Instagram y editar los textos del sitio.</figcaption></figure>
+<figure class="vista-producto"><button type="button" aria-label="Ampliar Producto de Matitas"><img src="img/matitas/producto.png" alt="Ficha de creación de un producto del catálogo" loading="lazy"><span>Ampliar ⤢</span></button>
+<figcaption>El producto se guarda primero como borrador. Después se agregan las fotos y se publica cuando está listo.</figcaption></figure>
+<figure class="vista-categoria"><button type="button" aria-label="Ampliar Categoría de Matitas"><img src="img/matitas/categoria.png" alt="Formulario de nueva categoría con nombre y slug" loading="lazy"><span>Ampliar ⤢</span></button>
+<figcaption>Cada categoría tiene un nombre y un identificador que se utiliza en la dirección web.</figcaption></figure>
+<figure class="vista-web"><button type="button" aria-label="Ampliar Sitio web de Matitas"><img src="img/matitas.jpg" alt="Portada pública de Matitas" loading="lazy"><span>Ampliar ⤢</span></button>
+<figcaption>El catálogo público permite buscar plantas y accesorios y consultar su disponibilidad.</figcaption></figure>
+<dialog aria-label="Vista ampliada de Matitas"><form method="dialog"><button>Cerrar ×</button></form></dialog></div>
+</article>
+<article id="ceramica">
+<div class="texto"><p class="micro">Sistema autoadministrable a medida</p><h3>Cerámica Gres</h3>
+<p>Para el Taller Los Jacintos desarrollé un panel personalizado que permite publicar cursos, actualizar la galería de obras y editar las preguntas frecuentes desde un mismo lugar.</p><div class="stack">React · TypeScript · Supabase</div>
+<p class="privacidad">Panel renderizado en local sin registros ni datos de acceso.</p>
+<div class="links"><a href="https://ceramicagres.cl/" target="_blank" rel="noopener">Ver taller ↗</a></div></div>
+<div class="pantallas gestion"><fieldset><legend>Vistas de Cerámica Gres</legend>
+<label><input type="radio" name="vista-ceramica" value="portada" checked>Panel</label>
+<label><input type="radio" name="vista-ceramica" value="cursos">Cursos</label>
+<label><input type="radio" name="vista-ceramica" value="galeria">Obras</label>
+<label><input type="radio" name="vista-ceramica" value="faq">FAQ</label>
+<label><input type="radio" name="vista-ceramica" value="web">Sitio web</label>
+</fieldset>
+<figure class="vista-portada"><button type="button" aria-label="Ampliar Panel de Cerámica Gres"><img src="img/ceramica/portada.png" alt="Panel de control del taller con los ajustes de portada" loading="lazy"><span>Ampliar ⤢</span></button>
+<figcaption>El taller puede elegir el fondo, ajustar el oscurecimiento y configurar videos distintos para escritorio y celular.</figcaption></figure>
+<figure class="vista-cursos"><button type="button" aria-label="Ampliar Cursos de Cerámica Gres"><img src="img/ceramica/cursos.png" alt="Formulario de creación de un curso del taller" loading="lazy"><span>Ampliar ⤢</span></button>
+<figcaption>Cada curso tiene horario, número de sesiones, precio y estado. Se puede asignar un contacto de inscripción específico.</figcaption></figure>
+<figure class="vista-galeria"><button type="button" aria-label="Ampliar Obras de Cerámica Gres"><img src="img/ceramica/galeria.png" alt="Editor de obras de la galería del taller" loading="lazy"><span>Ampliar ⤢</span></button>
+<figcaption>El editor permite subir una imagen, indicar si es una obra de autor o de alumnos y escribir una reseña.</figcaption></figure>
+<figure class="vista-faq"><button type="button" aria-label="Ampliar FAQ de Cerámica Gres"><img src="img/ceramica/faq.png" alt="Editor de preguntas frecuentes" loading="lazy"><span>Ampliar ⤢</span></button>
+<figcaption>El equipo puede escribir la pregunta y dar formato a la respuesta antes de publicarla.</figcaption></figure>
+<figure class="vista-web"><button type="button" aria-label="Ampliar Sitio web de Cerámica Gres"><img src="img/ceramica.jpg" alt="Portada pública del Taller Los Jacintos" loading="lazy"><span>Ampliar ⤢</span></button>
+<figcaption>La portada pública enlaza con los cursos, la galería y la información del taller.</figcaption></figure>
+<dialog aria-label="Vista ampliada de Cerámica Gres"><form method="dialog"><button>Cerrar ×</button></form></dialog></div>
+</article>
+<article id="illanesvera">
+<a class="visual captura" href="https://illanesvera.cl/" target="_blank" rel="noopener"><img src="img/illanesvera.jpg" width="1280" height="860" loading="lazy" alt="Portada de Illanes &amp; Vera"></a>
+<div class="texto"><p class="micro">WordPress · Sitio jurídico</p><h3>Illanes &amp; Vera</h3>
+<p>Trabajé en el sitio de WordPress y en páginas para campañas de Google Ads. Para la campaña de honorarios preparé una plantilla PHP con información del servicio y acceso directo a WhatsApp.</p><div class="stack">WordPress · PHP · CSS · JavaScript</div>
+<div class="links"><a href="https://illanesvera.cl/" target="_blank" rel="noopener">Ver sitio ↗</a><a href="https://illanesvera.cl/defensa-honorarios/" target="_blank" rel="noopener">Ver campaña ↗</a></div></div>
+</article>
+<article id="deslorelina">
+<a class="visual captura" href="https://implantesdeslorelina.cl/" target="_blank" rel="noopener"><img src="img/deslorelina.jpg" width="1280" height="860" loading="lazy" alt="Portada de Deslorelina"></a>
+<div class="texto"><p class="micro">Portal informativo</p><h3>Deslorelina</h3>
+<p>Organicé los contenidos en dos recorridos, para tutores y para profesionales veterinarios. El sitio integra publicaciones de Sanity, un formulario de contacto y medición con consentimiento.</p><div class="stack">Next.js · Sanity · TypeScript</div>
+<div class="links"><a href="https://implantesdeslorelina.cl/" target="_blank" rel="noopener">Ver portal ↗</a></div></div>
+</article>
+<article id="ipmd">
+<a class="visual captura" href="https://ipmd.vercel.app/" target="_blank" rel="noopener"><img src="img/ipmd.jpg" width="1280" height="860" loading="lazy" alt="Portada de IPMD Study Hub"></a>
+<div class="texto"><p class="micro">Herramienta de estudio</p><h3>IPMD Study Hub</h3>
+<p>Creé esta aplicación para estudiar procesamiento masivo de datos. Permite repasar por tema y explorar con diagramas conceptos de Hadoop, Spark y Kafka.</p><div class="stack">React · Vite · SVG</div>
+<div class="links"><a href="https://ipmd.vercel.app/" target="_blank" rel="noopener">Explorar aplicación ↗</a></div></div>
+</article></div></section>
+<section class="ancho" id="sistemas"><div class="titulo"><h2>Otras aplicaciones</h2><span class="micro">02 proyectos</span></div>
+<div class="proyectos">
+<article id="lista-espera">
+<div class="texto"><p class="micro">Salud · Aplicación interna</p><h3>Lista de espera clínica</h3>
+<p>El equipo registra solicitudes de hora y distingue las que siguen en espera de las que ya tienen una hora ofrecida. Puede indicar si la persona aceptó, rechazó la hora o no respondió.</p>
+<div class="stack">Next.js · TypeScript · Supabase · PostgreSQL</div>
+<p class="privacidad">Capturas de los componentes originales en un entorno aislado, sin conexión al sistema clínico ni datos de pacientes.</p>
+</div>
+<div class="pantallas gestion"><fieldset><legend>Vistas de la lista de espera clínica</legend>
+<label><input type="radio" name="vista-espera" value="espera-panel" checked>Panel</label>
+<label><input type="radio" name="vista-espera" value="espera-calendario">Calendario</label>
+<label><input type="radio" name="vista-espera" value="espera-historial">Historial</label>
+<label><input type="radio" name="vista-espera" value="espera-movil">Móvil</label>
+</fieldset>
+<figure class="vista-espera-panel"><button type="button" aria-label="Ampliar vista de lista de espera, Panel"><img src="img/espera/panel.png" alt="Panel principal con lista activa vacía y formulario de ingreso" loading="lazy"><span>Ampliar ⤢</span></button>
+<figcaption>La lista activa y el formulario de ingreso comparten la misma pantalla.</figcaption></figure>
+<figure class="vista-espera-calendario"><button type="button" aria-label="Ampliar vista de lista de espera, Calendario"><img src="img/espera/calendario.png" alt="Selector de fecha abierto sin ninguna cita seleccionada" loading="lazy"><span>Ampliar ⤢</span></button>
+<figcaption>La fecha de la cita original es opcional. Se puede escribir o seleccionar en el calendario.</figcaption></figure>
+<figure class="vista-espera-historial"><button type="button" aria-label="Ampliar vista de lista de espera, Historial"><img src="img/espera/historial.png" alt="Historial de movimientos sin registros" loading="lazy"><span>Ampliar ⤢</span></button>
+<figcaption>El historial permite revisar los movimientos de la lista. Cuando hay registros archivados, el equipo puede consultarlos y recuperarlos desde esta sección.</figcaption></figure>
+<figure class="vista-espera-movil"><button type="button" aria-label="Ampliar vista de lista de espera, Móvil"><img src="img/espera/movil.png" alt="Lista y formulario de ingreso vacíos en una pantalla móvil" loading="lazy"><span>Ampliar ⤢</span></button>
+<figcaption>En el teléfono, la lista aparece primero y el formulario se sitúa debajo.</figcaption></figure>
+<dialog aria-label="Vista ampliada de la lista de espera"><form method="dialog"><button>Cerrar ×</button></form></dialog>
+</div>
+</article>
+<article id="dogs-finder">
+<div class="texto"><p class="micro">Aplicación móvil · Trabajo de fin de grado</p>
+<h3>Dogs Finder</h3>
+<p>Desarrollé el frontend de una aplicación para reunir a perros perdidos con sus familias. Permite publicar avisos de perros perdidos o encontrados y buscar alertas por proximidad.</p>
+<div class="stack">React Native · Expo</div>
+<p class="privacidad">Vistas de los componentes originales en React Native Web, con tamaño de teléfono y perfil de demostración. Sin conexión al servicio ni acceso al GPS.</p>
+<div class="links"><a href="https://github.com/frana00/dogs-finder" target="_blank" rel="noopener">Ver código ↗</a></div></div>
+<div class="pantallas gestion"><fieldset><legend>Vistas de Dogs Finder</legend>
+<label><input type="radio" name="vista-dogs" value="dogs-filtro" checked>Cerca de ti</label>
+<label><input type="radio" name="vista-dogs" value="dogs-formulario">Nueva alerta</label>
+<label><input type="radio" name="vista-dogs" value="dogs-alertas">Inicio</label>
+<label><input type="radio" name="vista-dogs" value="dogs-acceso">Acceso</label>
+</fieldset>
+<figure class="vista-dogs-filtro"><button type="button" aria-label="Ampliar pantalla de Dogs Finder, Cerca de ti"><img src="img/dogs-finder/filtro.png" alt="Selector de distancia de búsqueda con la opción de 5 km marcada" loading="lazy"><span>Ampliar ⤢</span></button>
+<figcaption>El filtro permite elegir un radio de 1, 5, 10 o 20 km antes de iniciar la búsqueda.</figcaption></figure>
+<figure class="vista-dogs-formulario"><button type="button" aria-label="Ampliar pantalla de Dogs Finder, Nueva alerta"><img src="img/dogs-finder/formulario.png" alt="Formulario vacío para informar de un perro perdido o encontrado" loading="lazy"><span>Ampliar ⤢</span></button>
+<figcaption>El formulario permite describir al perro, indicar si está perdido o fue encontrado y revisar qué campos faltan.</figcaption></figure>
+<figure class="vista-dogs-alertas"><button type="button" aria-label="Ampliar pantalla de Dogs Finder, Inicio"><img src="img/dogs-finder/alertas.png" alt="Lista de alertas sin publicaciones y controles para filtrar por tipo" loading="lazy"><span>Ampliar ⤢</span></button>
+<figcaption>La pantalla principal agrupa las alertas por tipo y ofrece acceso al mapa. En esta vista la lista está vacía.</figcaption></figure>
+<figure class="vista-dogs-acceso"><button type="button" aria-label="Ampliar pantalla de Dogs Finder, Acceso"><img src="img/dogs-finder/acceso.png" alt="Pantalla de acceso a Dogs Finder sin credenciales" loading="lazy"><span>Ampliar ⤢</span></button>
+<figcaption>Desde el inicio de sesión se puede crear una cuenta o recuperar la contraseña.</figcaption></figure>
+<dialog aria-label="Vista ampliada de Dogs Finder"><form method="dialog"><button>Cerrar ×</button></form></dialog>
+</div>
+</article>
+</div></section>
+<nav class="ancho paso" aria-label="Seguir explorando"><a href="../datos/index.html">Explorar análisis de datos →</a><a href="https://www.linkedin.com/in/mariaillanes/" target="_blank" rel="noopener">Contactar por LinkedIn ↗</a></nav>
+
+</main>
+<footer class="ancho"><a href="https://github.com/frana00" target="_blank" rel="noopener">frana00 · GitHub ↗</a><a href="#inicio">Volver arriba ↑</a></footer>
+<script src="../paisaje.js"></script>
+<script src="visor.js"></script>
+</body></html>

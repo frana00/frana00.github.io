@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>frana00 · Datos en relieve</title>
+<meta name="description" content="Uso SQL, Python y Power BI para estudiar tiempos de espera, comparar campañas y reconstruir saldos mensuales.">
+<link rel="icon" href="../marca.svg">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body id="inicio" class="datos">
+<a class="saltar" href="#proyectos">Ir a los proyectos</a>
+<div class="cielo"><div class="paisaje" aria-hidden="true"></div>
+<header class="ancho"><a class="marca" href="../index.html" aria-label="frana00, inicio"><img src="../marca.svg" width="32" height="32" alt="">frana00</a>
+<nav aria-label="Principal"><a class="nav-inicio" href="../index.html">Inicio</a><a href="../datos/index.html" aria-current="page">Datos</a><a href="../desarrollo/index.html">Desarrollo</a><a class="acerca" href="../index.html#sobre-mi">Sobre mí</a><a class="contacto" href="https://www.linkedin.com/in/mariaillanes/" target="_blank" rel="noopener">LinkedIn ↗</a></nav></header>
+<section class="portada ancho">
+<div class="intro"><h1>Datos en relieve</h1>
+<p class="bajada">Uso SQL, Python y Power BI para estudiar tiempos de espera, comparar campañas y reconstruir saldos mensuales.</p>
+<div class="acciones"><a class="boton" href="#proyectos">Ver proyectos <span>↓</span></a><a href="https://github.com/frana00" target="_blank" rel="noopener">GitHub ↗</a></div>
+</div>
+<div class="serie" role="group" aria-label="Mediana nacional de espera quirúrgica en Chile, en días">
+<svg viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L100 66L200 92L300 76L400 40"/></svg>
+<button style="--x:0%;--y:0%" data-mes="Jun 2025" aria-label="Junio de 2025, 297 días">297</button>
+<button style="--x:25%;--y:55%" data-mes="Sep 2025" aria-label="Septiembre de 2025, 264 días">264</button>
+<button style="--x:50%;--y:76.6667%" data-mes="Dic 2025" aria-label="Diciembre de 2025, 251 días">251</button>
+<button style="--x:75%;--y:63.3333%" data-mes="Mar 2026" aria-label="Marzo de 2026, 259 días">259</button>
+<button style="--x:100%;--y:33.3333%" data-mes="Jun 2026" aria-label="Junio de 2026, 277 días" aria-pressed="true">277</button>
+</div>
+
+</section>
+<div class="leyenda ancho"><button id="pausa"><span>Ⅱ</span> Pausar movimiento</button><a href="#salud">Espera quirúrgica en Chile · <output>Jun 2026 — 277 días</output> ↘</a></div></div>
+<main><section id="proyectos" class="ancho">
+<div class="titulo"><h2>Análisis y visualización</h2><span class="micro">03 casos</span></div>
+<div class="proyectos"><article id="salud">
+<a class="visual salud" href="https://frana00.github.io/espera-no-ges-chile/" aria-label="Explorar el panel de listas de espera" target="_blank" rel="noopener">
+<div class="metrica">Espera quirúrgica en Chile <span>Días</span></div>
+<svg viewBox="0 0 320 145" role="img" aria-label="La mediana de espera bajó de 297 a 251 días y volvió a subir a 277 días.">
+<defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#136561" stop-opacity=".26"/><stop offset="1" stop-color="#136561" stop-opacity=".01"/></linearGradient></defs>
+<path class="guia" d="M22 35H298M22 70H298M22 105H298"/>
+<path d="M22 32L91 81.5L160 101L229 89L298 62V118H22Z" fill="url(#area)"/>
+<path d="M22 32L91 81.5L160 101L229 89L298 62" stroke="currentColor" stroke-width="3" fill="none"/>
+<g stroke="currentColor" stroke-width="2.5" fill="#faf8f2"><circle cx="22" cy="32" r="4"/><circle cx="91" cy="81.5" r="4"/><circle cx="160" cy="101" r="4"/><circle cx="229" cy="89" r="4"/><circle cx="298" cy="62" r="4"/></g>
+<g text-anchor="middle"><text x="22" y="20">297</text><text x="160" y="89">251</text><text x="298" y="50">277</text>
+<g class="eje"><text x="22" y="139">Jun 25</text><text x="160" y="139">Dic 25</text><text x="298" y="139">Jun 26</text></g></g>
+</svg></a>
+<div class="texto">
+<p class="micro">Salud pública · MINSAL</p>
+<h3>Listas de espera no GES</h3>
+<p>En Chile, la mediana de espera quirúrgica bajó 20 días en un año. En 9 de los 29 Servicios de Salud subieron tanto la mediana como las solicitudes pendientes.</p>
+<div class="stack">Python · SQLite · JavaScript</div>
+<div class="links"><a href="https://frana00.github.io/espera-no-ges-chile/" target="_blank" rel="noopener">Ver panel ↗</a><a href="https://github.com/frana00/espera-no-ges-chile" target="_blank" rel="noopener">Código y análisis ↗</a></div>
+<details class="metodo"><summary>Cómo validé los datos del MINSAL</summary><p>Extraje diez tablas de cinco informes trimestrales. En cada corte comprobé que la suma de los 29 servicios coincidiera con el total de Chile. Para los días de espera usé la mediana nacional publicada, ya que las medianas locales no se pueden sumar.</p>
+<div class="links"><a href="https://github.com/frana00/espera-no-ges-chile/blob/main/docs/guia.md" target="_blank" rel="noopener">Método y diccionario ↗</a><a href="https://github.com/frana00/espera-no-ges-chile/actions/workflows/calidad.yml" target="_blank" rel="noopener">Pruebas ↗</a></div></details>
+</div></article>
+<article>
+<a class="visual ventas" href="https://frana00.github.io/marketing-conversiones/" aria-label="Explorar el panel de marketing" target="_blank" rel="noopener">
+<div class="metrica">Costo por cliente <span>CLP</span></div>
+<svg viewBox="0 0 320 145" role="img" aria-label="Costo por cliente en prospección 45 mil pesos, búsqueda 15 mil y remarketing 12.500.">
+<g class="eje"><text x="3" y="18">Prospección</text><text x="3" y="65">Búsqueda</text><text x="3" y="112">Remarketing</text></g>
+<g text-anchor="end"><text x="317" y="18">$45.000</text><text x="317" y="65">$15.000</text><text x="317" y="112">$12.500</text></g>
+<path stroke="currentColor" stroke-opacity=".12" stroke-width="12" d="M3 32H317M3 79H317M3 126H317"/>
+<path stroke="currentColor" stroke-width="12" d="M3 32H317M3 79H107.67M3 126H90.22"/>
+</svg></a>
+<div class="texto">
+<p class="micro">Marketing · Simulación</p>
+<h3>Del clic al cliente</h3>
+<p>Prospección consiguió los clics de WhatsApp más baratos, pero cada cliente costó el triple que en búsqueda. El simulador permite redistribuir el presupuesto.</p>
+<div class="stack">Python · pandas · SQL</div>
+<div class="links"><a href="https://frana00.github.io/marketing-conversiones/" target="_blank" rel="noopener">Ver panel ↗</a><a href="https://github.com/frana00/marketing-conversiones" target="_blank" rel="noopener">Código y análisis ↗</a></div>
+<details class="metodo"><summary>Cómo conté las conversiones</summary><p>Los 906 clics en WhatsApp corresponden a 790 sesiones. Agrupé los eventos repetidos antes de cruzarlos con el CRM. De esas sesiones, 360 llegaron a una conversación y 62 terminaron en una primera venta.</p>
+<div class="links"><a href="https://github.com/frana00/marketing-conversiones/blob/main/docs/guia.md" target="_blank" rel="noopener">Método y diccionario ↗</a><a href="https://github.com/frana00/marketing-conversiones/actions/workflows/calidad.yml" target="_blank" rel="noopener">Pruebas ↗</a></div></details>
+</div></article>
+<article id="cobros">
+<a class="visual cobros" href="https://frana00.github.io/crm-veterinario-docs/" aria-label="Explorar el panel de cobros veterinarios" target="_blank" rel="noopener">
+<div class="metrica">Saldo por cobrar en junio <span>CLP</span></div>
+<svg viewBox="0 0 320 145" role="img" aria-label="210 mil pesos en documentos con pagos parciales y 170 mil sin abonos.">
+<g fill="none" stroke="currentColor" stroke-width="17"><circle cx="76" cy="75" r="55" opacity=".16"/><circle cx="76" cy="75" r="55" pathLength="380" stroke-dasharray="210 170" transform="rotate(-90 76 75)"/></g>
+<text x="76" y="81" text-anchor="middle" style="font-size:21px">55,3 %</text>
+<g class="eje"><text x="177" y="40">Con abonos</text><text x="177" y="99">Sin abonos</text></g>
+<text x="177" y="61">$210.000</text><text x="177" y="120">$170.000</text>
+<circle cx="164" cy="36" r="5"/><circle cx="164" cy="95" r="5" opacity=".25"/>
+</svg></a>
+<div class="texto">
+<p class="micro">Finanzas · Simulación</p>
+<h3>Clínica veterinaria</h3>
+<p>En esta simulación independiente del <a class="origen" href="../desarrollo/index.html#crm">CRM veterinario</a> reconstruí seis cierres con datos ficticios. Los comprobantes con pagos parciales representan el 55,3 % del saldo simulado de junio.</p>
+<div class="stack">SQL · Python · Power BI</div>
+<div class="links"><a href="https://frana00.github.io/crm-veterinario-docs/" target="_blank" rel="noopener">Ver panel ↗</a><a href="https://github.com/frana00/crm-veterinario-docs" target="_blank" rel="noopener">Código y análisis ↗</a></div>
+<details class="metodo"><summary>Cómo reconstruí los cierres</summary><p>Sumé los abonos de cada documento hasta el último día de cada mes. Una prueba comprueba que un pago de julio mantenga intacto el saldo de junio. También comparé los seis cierres de SQLite con los datos publicados.</p>
+<div class="links"><a href="https://github.com/frana00/crm-veterinario-docs/blob/main/docs/guia.md" target="_blank" rel="noopener">Método y diccionario ↗</a><a href="https://github.com/frana00/crm-veterinario-docs/actions/workflows/calidad.yml" target="_blank" rel="noopener">Pruebas ↗</a></div></details>
+</div></article></div></section>
+
+<nav class="ancho paso" aria-label="Seguir explorando"><a href="../desarrollo/index.html">Explorar desarrollo →</a><a href="https://www.linkedin.com/in/mariaillanes/" target="_blank" rel="noopener">Contactar por LinkedIn ↗</a></nav>
+
+</main>
+<footer class="ancho"><a href="https://github.com/frana00" target="_blank" rel="noopener">frana00 · GitHub ↗</a><a href="#inicio">Volver arriba ↑</a></footer>
+<script src="../paisaje.js"></script>
+</body></html>
