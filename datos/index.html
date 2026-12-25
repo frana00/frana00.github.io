@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>frana00 · Datos en relieve</title>
-<meta name="description" content="Uso SQL, Python y Power BI para estudiar tiempos de espera, comparar campañas y reconstruir saldos mensuales.">
+<meta name="description" content="Uso SQL, Python y Power BI para analizar rutas aéreas, tiempos de espera, aprendizaje, campañas y cobros.">
 <link rel="icon" href="../marca.svg">
 <link rel="stylesheet" href="../estilo.css">
 </head>
@@ -15,7 +15,7 @@
 <nav aria-label="Principal"><a class="nav-inicio" href="../index.html">Inicio</a><a href="../datos/index.html" aria-current="page">Datos</a><a href="../desarrollo/index.html">Desarrollo</a><a class="acerca" href="../index.html#sobre-mi">Sobre mí</a><a class="contacto" href="https://www.linkedin.com/in/mariaillanes/" target="_blank" rel="noopener">LinkedIn ↗</a></nav></header>
 <section class="portada ancho">
 <div class="intro"><h1>Datos en relieve</h1>
-<p class="bajada">Uso SQL, Python y Power BI para estudiar tiempos de espera, comparar campañas y reconstruir saldos mensuales.</p>
+<p class="bajada">Uso SQL, Python y Power BI para analizar rutas aéreas, tiempos de espera, aprendizaje, campañas y cobros.</p>
 <div class="acciones"><a class="boton" href="#proyectos">Ver proyectos <span>↓</span></a><a href="https://github.com/frana00" target="_blank" rel="noopener">GitHub ↗</a></div>
 </div>
 <div class="serie" role="group" aria-label="Mediana nacional de espera quirúrgica en Chile, en días">
@@ -30,8 +30,23 @@
 </section>
 <div class="leyenda ancho"><button id="pausa"><span>Ⅱ</span> Pausar movimiento</button><a href="#salud">Espera quirúrgica en Chile · <output>Jun 2026 — 277 días</output> ↘</a></div></div>
 <main><section id="proyectos" class="ancho">
-<div class="titulo"><h2>Análisis y visualización</h2><span class="micro">04 casos</span></div>
-<div class="proyectos"><article id="salud">
+<div class="titulo"><h2>Análisis y visualización</h2><span class="micro">05 casos</span></div>
+<div class="proyectos"><article id="aerometria">
+<a class="visual" style="padding:0" href="aerometria/index.html#backtesting" target="_blank" rel="noopener" aria-label="Abrir la comparación de estrategias">
+<img src="aerometria/aciertos.svg" alt="El criterio equilibrado ganó en siete semestres y empató en cuatro." width="360" height="210" style="display:block;width:100%;height:auto"></a>
+<div class="texto">
+<p class="micro">Transporte aéreo · JAC Chile</p>
+<h3>Aerometría</h3>
+<p>¿Qué cinco rutas aéreas conviene estudiar primero? Al combinar seis indicadores, identifiqué <strong>41 de 55</strong> selecciones que superaron la variación nacional de pasajeros en el semestre siguiente. Elegir por volumen acertó en 31.</p>
+<div class="stack">SQL · DuckDB · Python · Power BI · DAX</div>
+<div class="links"><a href="aerometria/index.html#backtesting" target="_blank" rel="noopener">Ver resultados ↗</a><a href="https://github.com/frana00/aerometria" target="_blank" rel="noopener">GitHub ↗</a><a href="aerometria/Aerometria.zip" download>Descargar ZIP ↓</a></div>
+<details class="metodo"><summary>Cómo comparé las estrategias</summary>
+<p>Reconstruí once decisiones de mayo de 2021 a mayo de 2026. Cada regla eligió cinco rutas con información hasta ese corte. Comparé el semestre siguiente con los mismos meses del año anterior.</p>
+<p>El criterio equilibrado combinó volumen, crecimiento, concentración, proyección, variabilidad y error histórico. Ganó en siete cortes y empató en cuatro. Con un mes de retraso simulado, los aciertos bajaron de 41 a 38 frente a los 31 por volumen.</p>
+<p>El análisis sirve para priorizar estudios. Para estimar rentabilidad faltarían tarifas, costos y capacidad. El panel web es independiente del proyecto de Power BI, pendiente de prueba en Desktop.</p>
+<div class="links"><a href="aerometria/index.html#prediccion" target="_blank" rel="noopener">Comparar pronósticos ↗</a><a href="https://datos.gob.cl/dataset/trafico-aereo" target="_blank" rel="noopener">Fuente JAC ↗</a></div></details>
+</div></article>
+<article id="salud">
 <a class="visual salud" href="https://frana00.github.io/espera-no-ges-chile/" aria-label="Explorar el panel de listas de espera" target="_blank" rel="noopener">
 <div class="metrica">Espera quirúrgica en Chile <span>Días</span></div>
 <svg viewBox="0 0 320 145" role="img" aria-label="La mediana de espera bajó de 297 a 251 días y volvió a subir a 277 días.">
