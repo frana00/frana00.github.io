@@ -3,10 +3,10 @@
 Versión de revisión local. Abre index.html en el navegador. Las tres páginas usan rutas relativas y funcionan sin servidor ni instalación. Los enlaces a demostraciones, redes profesionales y repositorios requieren internet.
 
 - [Portada](index.html) con dos casos de datos, CRM veterinario y presentación profesional.
-- [Datos](datos/index.html) con los tres análisis, metodología y pruebas.
+- [Datos](datos/index.html) con los cuatro análisis, metodología y pruebas.
 - [Desarrollo](desarrollo/index.html) con cinco sitios públicos y tres aplicaciones.
 
-Las páginas comparten estilo.css, marca.svg y paisaje.js. El paisaje es una ilustración generativa. La serie de la página de datos muestra la mediana nacional de espera quirúrgica para cinco cortes del MINSAL entre junio de 2025 y junio de 2026. Los gráficos en SVG corresponden a cortes fijos de espera.csv, campanas.csv y cierres.csv de cada proyecto. Las imágenes de desarrollo/img son capturas locales de las portadas públicas.
+Las páginas comparten estilo.css, marca.svg y paisaje.js. El paisaje es una ilustración generativa. La serie de la página de datos muestra la mediana nacional de espera quirúrgica para cinco cortes del MINSAL entre junio de 2025 y junio de 2026. Los gráficos en SVG corresponden a cortes fijos de espera.csv, grupos.csv, campanas.csv y cierres.csv de cada proyecto. Las imágenes de desarrollo/img son capturas locales de las portadas públicas.
 
 La carpeta cordillera conserva el prototipo anterior para comparar durante la revisión.
 

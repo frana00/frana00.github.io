@@ -30,7 +30,7 @@
 </section>
 <div class="leyenda ancho"><button id="pausa"><span>Ⅱ</span> Pausar movimiento</button><a href="#salud">Espera quirúrgica en Chile · <output>Jun 2026 — 277 días</output> ↘</a></div></div>
 <main><section id="proyectos" class="ancho">
-<div class="titulo"><h2>Análisis y visualización</h2><span class="micro">03 casos</span></div>
+<div class="titulo"><h2>Análisis y visualización</h2><span class="micro">04 casos</span></div>
 <div class="proyectos"><article id="salud">
 <a class="visual salud" href="https://frana00.github.io/espera-no-ges-chile/" aria-label="Explorar el panel de listas de espera" target="_blank" rel="noopener">
 <div class="metrica">Espera quirúrgica en Chile <span>Días</span></div>
@@ -51,6 +51,24 @@
 <div class="links"><a href="https://frana00.github.io/espera-no-ges-chile/" target="_blank" rel="noopener">Ver panel ↗</a><a href="https://github.com/frana00/espera-no-ges-chile" target="_blank" rel="noopener">Código y análisis ↗</a></div>
 <details class="metodo"><summary>Cómo validé los datos del MINSAL</summary><p>Extraje diez tablas de cinco informes trimestrales. En cada corte comprobé que la suma de los 29 servicios coincidiera con el total de Chile. Para los días de espera usé la mediana nacional publicada, ya que las medianas locales no se pueden sumar.</p>
 <div class="links"><a href="https://github.com/frana00/espera-no-ges-chile/blob/main/docs/guia.md" target="_blank" rel="noopener">Método y diccionario ↗</a><a href="https://github.com/frana00/espera-no-ges-chile/actions/workflows/calidad.yml" target="_blank" rel="noopener">Pruebas ↗</a></div></details>
+</div></article>
+<article id="aprendizaje">
+<a class="visual aprendizaje" href="https://frana00.github.io/error-y-aprendizaje/" aria-label="Explorar el panel de error y aprendizaje" target="_blank" rel="noopener">
+<div class="metrica">Progreso frente a lo esperado <span>Aciertos/min</span></div>
+<svg viewBox="0 0 320 145" role="img" aria-label="Diferencia frente a lo esperado según el error inicial. Hasta 5 por ciento, más 0,3. De 5 a 10, más 0,6. De 10 a 20, más 0,5. Más de 20, menos 4,6.">
+<path class="guia" d="M3 34H317"/>
+<path d="M21 34V29.2H63V34ZM100 34V24.4H142V34ZM179 34V26H221V34ZM258 34V107.6H300V34Z"/>
+<g text-anchor="middle"><text x="42" y="19">+0,3</text><text x="121" y="14">+0,6</text><text x="200" y="16">+0,5</text><text x="279" y="24">−4,6</text>
+<g class="eje"><text x="42" y="139">Hasta 5 %</text><text x="121" y="139">5-10 %</text><text x="200" y="139">10-20 %</text><text x="279" y="139">Más de 20 %</text></g></g>
+</svg></a>
+<div class="texto">
+<p class="micro">Ciencia cognitiva · Datos públicos</p>
+<h3>Error y aprendizaje</h3>
+<p>Quienes fallaban entre un 10 y un 20 % al empezar parecían mejorar más. La ventaja desapareció al comparar personas con un nivel inicial similar.</p>
+<div class="stack">Python · DuckDB · JavaScript</div>
+<div class="links"><a href="https://frana00.github.io/error-y-aprendizaje/" target="_blank" rel="noopener">Ver panel ↗</a><a href="https://github.com/frana00/error-y-aprendizaje" target="_blank" rel="noopener">Código y análisis ↗</a></div>
+<details class="metodo"><summary>Cómo hice una comparación justa</summary><p>Partí de 2,69 millones de respuestas de 1.000 personas y quité 49.464 filas duplicadas. Medí el error inicial y el nivel de partida en partidas distintas, para que una mala racha no pareciera una mejora. Los datos originales no indican una licencia, así que publico solo resultados agregados y enlazo la fuente.</p>
+<div class="links"><a href="https://github.com/frana00/error-y-aprendizaje/blob/main/docs/guia.md" target="_blank" rel="noopener">Método y diccionario ↗</a><a href="https://github.com/frana00/error-y-aprendizaje/actions/workflows/calidad.yml" target="_blank" rel="noopener">Pruebas ↗</a></div></details>
 </div></article>
 <article>
 <a class="visual ventas" href="https://frana00.github.io/marketing-conversiones/" aria-label="Explorar el panel de marketing" target="_blank" rel="noopener">

@@ -49,6 +49,7 @@ article:before{content:"0"counter(proyecto);font:italic 26px Georgia;color:#677c
 .salud{--accent:#1c655c;--tint:#e2ece4}
 .ventas{--accent:#98462d;--tint:#f3e6d9}
 .cobros{--accent:#355271;--tint:#e2e9ef}
+.aprendizaje{--accent:#8a2c5b;--tint:#f2e4eb}
 .metrica{font-size:15px;font-weight:550}
 .visual svg{display:block;width:100%;margin-top:12px;fill:currentColor;font-size:15px;font-weight:600}
 .guia{fill:none;stroke:currentColor;opacity:.2;stroke-dasharray:3 4}
