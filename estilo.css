@@ -256,8 +256,8 @@ h4+p{color:#3b514f}
 }
 .sin-numero .captura img{aspect-ratio:1.6;object-fit:cover;object-position:top}
 
-/* Pregunta y conclusión de cada análisis */
+/* Pregunta, motivo y conclusión de cada análisis */
 .texto .pregunta{font:400 clamp(20px,1.75vw,24px)/1.35 Georgia,serif;letter-spacing:-.015em;color:var(--ink)}
-.texto .conclusion{margin-top:14px;color:#3b514f}
+.texto .motivo,.texto .conclusion{margin-top:14px;color:#3b514f}
 .metodo h4{font:600 15px/1.4 "Helvetica Neue",Arial,sans-serif;letter-spacing:0;margin:18px 0 0}
 .metodo h4+p{margin-top:4px}
