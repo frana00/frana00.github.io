@@ -70,10 +70,21 @@
 <div class="texto">
 <p class="micro">Salud pública · MINSAL</p>
 <h3>Listas de espera no GES</h3>
-<p>En Chile, la mediana de espera quirúrgica bajó 20 días en un año. En 9 de los 29 Servicios de Salud subieron tanto la mediana como las solicitudes pendientes.</p>
+<p class="pregunta">Si baja la mediana de espera, ¿la lista de cirugías va mejor?</p>
+<p class="conclusion"><strong>Mi conclusión.</strong> No basta con ese dato. En un año la mediana bajó de 297 a 277 días, pero las solicitudes pendientes subieron un <strong>15,3 %</strong>. Miraría las dos medidas juntas y empezaría por los <strong>9 de 29</strong> Servicios de Salud donde ambas aumentaron.</p>
 <div class="stack">Python · SQLite · JavaScript</div>
 <div class="links"><a href="https://frana00.github.io/espera-no-ges-chile/" target="_blank" rel="noopener">Ver panel ↗</a><a href="https://github.com/frana00/espera-no-ges-chile" target="_blank" rel="noopener">Código y análisis ↗</a></div>
-<details class="metodo"><summary>Cómo validé los datos del MINSAL</summary><p>Extraje diez tablas de cinco informes trimestrales. En cada corte comprobé que la suma de los 29 servicios coincidiera con el total de Chile. Para los días de espera usé la mediana nacional publicada, ya que las medianas locales no se pueden sumar.</p>
+<details class="metodo"><summary>Las preguntas y lo que encontré</summary>
+<h4>¿La mejora fue constante?</h4>
+<p>No. La mediana bajó hasta 251 días en diciembre de 2025 y volvió a subir 26 días hasta junio de 2026. Al comparar solo junio con junio, ese repunte no se ve.</p>
+<h4>¿Dónde aumentó más la espera?</h4>
+<p>En Coquimbo. La mediana pasó de 280 a 340 días y quedó 63 por encima de la nacional.</p>
+<h4>¿Qué servicio investigaría?</h4>
+<p>Los Ríos. Sus solicitudes quirúrgicas pasaron de 7.949 a 17.418. Revisaría las entradas y salidas por especialidad y si cambió la forma de registrar.</p>
+<h4>¿Qué no puedo afirmar?</h4>
+<p>Por qué cambió la lista. Los informes muestran lo que quedaba pendiente en cada corte. Además, una persona puede tener varias solicitudes.</p>
+<h4>¿Cómo validé los datos?</h4>
+<p>Extraje diez tablas de cinco informes trimestrales del MINSAL. En cada corte comprobé que la suma de los 29 servicios coincidiera con el total de Chile. Para los días de espera usé la mediana nacional publicada, ya que las medianas locales no se pueden sumar.</p>
 <div class="links"><a href="https://github.com/frana00/espera-no-ges-chile/blob/main/docs/guia.md" target="_blank" rel="noopener">Método y diccionario ↗</a><a href="https://github.com/frana00/espera-no-ges-chile/actions/workflows/calidad.yml" target="_blank" rel="noopener">Pruebas ↗</a></div></details>
 </div></article>
 <article id="aprendizaje">
@@ -88,10 +99,22 @@
 <div class="texto">
 <p class="micro">Ciencia cognitiva · Datos públicos</p>
 <h3>Error y aprendizaje</h3>
-<p>Quienes fallaban entre un 10 y un 20 % al empezar parecían mejorar más. La ventaja desapareció al comparar personas con un nivel inicial similar.</p>
+<p class="pregunta">¿Aprendemos más cuando nos equivocamos?</p>
+<p class="motivo">Vi un video que decía que el error potencia la plasticidad neuronal y busqué datos públicos para explorarlo.</p>
+<p class="conclusion"><strong>Mi conclusión.</strong> En este juego, fallar más al empezar no llevó a mejorar más. Quienes fallaban entre un 10 y un 20 % parecían avanzar más, pero la ventaja desapareció al comparar personas con un nivel inicial similar.</p>
 <div class="stack">Python · DuckDB · JavaScript</div>
 <div class="links"><a href="https://frana00.github.io/error-y-aprendizaje/" target="_blank" rel="noopener">Ver panel ↗</a><a href="https://github.com/frana00/error-y-aprendizaje" target="_blank" rel="noopener">Código y análisis ↗</a></div>
-<details class="metodo"><summary>Cómo hice una comparación justa</summary><p>Partí de 2,69 millones de respuestas de 1.000 personas y quité 49.464 filas duplicadas. Medí el error inicial y el nivel de partida en partidas distintas, para que una mala racha no pareciera una mejora. Los datos originales no indican una licencia, así que publico solo resultados agregados y enlazo la fuente.</p>
+<details class="metodo"><summary>Las preguntas y lo que encontré</summary>
+<h4>¿Mejoran más quienes más fallan al empezar?</h4>
+<p>A simple vista, sí. El grupo que fallaba entre un 10 y un 20 % ganó 21,0 aciertos por minuto, frente a 15,9 en el que fallaba hasta un 5 %. Frente a lo esperado por su nivel, la diferencia queda en +0,5 y +0,3.</p>
+<h4>¿Qué pasa justo después de un error?</h4>
+<p>La siguiente respuesta tarda 210 ms más. Aun así, la probabilidad de volver a fallar sube 5,1 puntos.</p>
+<h4>¿Cambia con la edad?</h4>
+<p>La pausa es mayor en las personas de más edad. Pasa de 132 ms a los 21-30 años a 293 ms a los 71-80.</p>
+<h4>¿Qué no puedo afirmar?</h4>
+<p>Que el error ayude o perjudique. Son asociaciones, y los datos miden aprendizaje en un juego, no cambios en el cerebro. Para probarlo propondría un experimento que asignara al azar la dificultad.</p>
+<h4>¿Cómo hice una comparación justa?</h4>
+<p>Partí de 2,69 millones de respuestas de 1.000 personas y quité 49.464 filas duplicadas. Medí el error inicial y el nivel de partida en partidas distintas, para que una mala racha no pareciera una mejora. Los datos originales no indican una licencia, así que publico solo resultados agregados y enlazo la fuente.</p>
 <div class="links"><a href="https://github.com/frana00/error-y-aprendizaje/blob/main/docs/guia.md" target="_blank" rel="noopener">Método y diccionario ↗</a><a href="https://github.com/frana00/error-y-aprendizaje/actions/workflows/calidad.yml" target="_blank" rel="noopener">Pruebas ↗</a></div></details>
 </div></article>
 <article>
@@ -106,10 +129,21 @@
 <div class="texto">
 <p class="micro">Marketing · Simulación</p>
 <h3>Del clic al cliente</h3>
-<p>Prospección consiguió los clics de WhatsApp más baratos, pero cada cliente costó el triple que en búsqueda. El simulador permite redistribuir el presupuesto.</p>
+<p class="pregunta">¿Qué campaña conviene potenciar si la meta es conseguir clientes?</p>
+<p class="conclusion"><strong>Mi conclusión.</strong> En esta simulación, búsqueda. Prospección consigue los clics de WhatsApp más baratos, pero cada cliente cuesta <strong>$45.000</strong>, el triple que en búsqueda. Probaría a mover un 10 % de su presupuesto antes de hacer un cambio mayor.</p>
 <div class="stack">Python · pandas · SQL</div>
 <div class="links"><a href="https://frana00.github.io/marketing-conversiones/" target="_blank" rel="noopener">Ver panel ↗</a><a href="https://github.com/frana00/marketing-conversiones" target="_blank" rel="noopener">Código y análisis ↗</a></div>
-<details class="metodo"><summary>Cómo conté las conversiones</summary><p>Los 906 clics en WhatsApp corresponden a 790 sesiones. Agrupé los eventos repetidos antes de cruzarlos con el CRM. De esas sesiones, 360 llegaron a una conversación y 62 terminaron en una primera venta.</p>
+<details class="metodo"><summary>Las preguntas y lo que encontré</summary>
+<h4>¿El clic más barato trae al cliente más barato?</h4>
+<p>No. En prospección, cada sesión con clic en WhatsApp cuesta $1.000, frente a $2.500 en búsqueda. Por cliente son $45.000 y $15.000.</p>
+<h4>¿Qué pérdida investigaría primero?</h4>
+<p>La que hay en prospección entre el clic en WhatsApp y la conversación. Solo el 31,1 % de las sesiones con clic llega a conversar, frente al 65,4 % en búsqueda. Revisaría si el anuncio y la página prometen lo mismo.</p>
+<h4>¿Qué pasaría al mover un 10 %?</h4>
+<p>Con el mismo gasto se pasaría de 62 a 64 clientes, si los costos medios se mantienen.</p>
+<h4>¿Qué no puedo afirmar?</h4>
+<p>Que ocurriría igual en un negocio real. Los datos son ficticios y el costo de cada cliente adicional podría subir. Tampoco mido rentabilidad, porque faltan los costos del servicio.</p>
+<h4>¿Cómo conté las conversiones?</h4>
+<p>Los 906 clics en WhatsApp corresponden a 790 sesiones. Agrupé los eventos repetidos antes de cruzarlos con el CRM. De esas sesiones, 360 llegaron a una conversación y 62 terminaron en una primera venta.</p>
 <div class="links"><a href="https://github.com/frana00/marketing-conversiones/blob/main/docs/guia.md" target="_blank" rel="noopener">Método y diccionario ↗</a><a href="https://github.com/frana00/marketing-conversiones/actions/workflows/calidad.yml" target="_blank" rel="noopener">Pruebas ↗</a></div></details>
 </div></article>
 <article id="cobros">
@@ -125,10 +159,21 @@
 <div class="texto">
 <p class="micro">Finanzas · Simulación</p>
 <h3>Clínica veterinaria</h3>
-<p>En esta simulación independiente del <a class="origen" href="../desarrollo/index.html#crm">CRM veterinario</a> reconstruí seis cierres con datos ficticios. Los comprobantes con pagos parciales representan el 55,3 % del saldo simulado de junio.</p>
+<p class="pregunta">¿Por qué aumentó el saldo pendiente si en junio entraron $360.000?</p>
+<p class="conclusion"><strong>Mi conclusión.</strong> Porque la clínica emitió $500.000 ese mes, más de lo que cobró, y el saldo pasó de $240.000 a $380.000. Empezaría por los tres comprobantes con pagos parciales, que suman el <strong>55,3 %</strong> de lo pendiente. Es una simulación con datos ficticios, independiente del <a class="origen" href="../desarrollo/index.html#crm">CRM veterinario</a>.</p>
 <div class="stack">SQL · Python · Power BI</div>
 <div class="links"><a href="https://frana00.github.io/crm-veterinario-docs/" target="_blank" rel="noopener">Ver panel ↗</a><a href="https://github.com/frana00/crm-veterinario-docs" target="_blank" rel="noopener">Código y análisis ↗</a></div>
-<details class="metodo"><summary>Cómo reconstruí los cierres</summary><p>Sumé los abonos de cada documento hasta el último día de cada mes. Una prueba comprueba que un pago de julio mantenga intacto el saldo de junio. También comparé los seis cierres de SQLite con los datos publicados.</p>
+<details class="metodo"><summary>Las preguntas y lo que encontré</summary>
+<h4>¿Todo lo que entró en junio era de junio?</h4>
+<p>No. De los $360.000, $80.000 correspondían a meses anteriores. Los mostraría aparte para no confundirlos con cobros nuevos.</p>
+<h4>¿Qué reclamaría en los pagos parciales?</h4>
+<p>Solo la diferencia. Esos tres comprobantes ya tienen abonos y les faltan $210.000.</p>
+<h4>¿Hay deuda antigua?</h4>
+<p>Un comprobante de $30.000 lleva más de 90 días abierto. Revisaría las condiciones de pago antes de darlo por vencido.</p>
+<h4>¿Qué no puedo afirmar?</h4>
+<p>Cuánto cobra una clínica real ni qué mejora aporta el CRM. Tampoco hay fechas de vencimiento, así que la antigüedad se cuenta desde la emisión.</p>
+<h4>¿Cómo reconstruí los cierres?</h4>
+<p>Sumé los abonos de cada documento hasta el último día de cada mes. Una prueba comprueba que un pago de julio mantenga intacto el saldo de junio. También comparé los seis cierres de SQLite con los datos publicados.</p>
 <div class="links"><a href="https://github.com/frana00/crm-veterinario-docs/blob/main/docs/guia.md" target="_blank" rel="noopener">Método y diccionario ↗</a><a href="https://github.com/frana00/crm-veterinario-docs/actions/workflows/calidad.yml" target="_blank" rel="noopener">Pruebas ↗</a></div></details>
 </div></article></div></section>
 
