@@ -37,13 +37,21 @@
 <div class="texto">
 <p class="micro">Transporte aéreo · JAC Chile</p>
 <h3>Aerometría</h3>
-<p>¿Qué cinco rutas aéreas conviene estudiar primero? Al combinar seis indicadores, identifiqué <strong>41 de 55</strong> selecciones que superaron la variación nacional de pasajeros en el semestre siguiente. Elegir por volumen acertó en 31.</p>
+<p class="pregunta">Si solo pudiera estudiar cinco rutas aéreas por semestre, ¿bastaría con elegir las de más pasajeros?</p>
+<p class="conclusion"><strong>Mi conclusión.</strong> En los once semestres que reconstruí, no. Al combinar seis indicadores, <strong>41 de 55</strong> selecciones evolucionaron mejor que el mercado nacional. Al elegir por pasajeros fueron 31. Usaría la combinación para decidir qué rutas estudiar primero.</p>
 <div class="stack">SQL · DuckDB · Python · Power BI · DAX</div>
 <div class="links"><a href="aerometria/index.html#backtesting" target="_blank" rel="noopener">Ver resultados ↗</a><a href="https://github.com/frana00/aerometria" target="_blank" rel="noopener">GitHub ↗</a><a href="aerometria/Aerometria.zip" download>Descargar ZIP ↓</a></div>
-<details class="metodo"><summary>Cómo comparé las estrategias</summary>
-<p>Reconstruí once decisiones de mayo de 2021 a mayo de 2026. Cada regla eligió cinco rutas con información hasta ese corte. Comparé el semestre siguiente con los mismos meses del año anterior.</p>
-<p>El criterio equilibrado combinó volumen, crecimiento, concentración, proyección, variabilidad y error histórico. Ganó en siete cortes y empató en cuatro. Con un mes de retraso simulado, los aciertos bajaron de 41 a 38 frente a los 31 por volumen.</p>
-<p>El análisis sirve para priorizar estudios. Para estimar rentabilidad faltarían tarifas, costos y capacidad. El panel web es independiente del proyecto de Power BI, pendiente de prueba en Desktop.</p>
+<details class="metodo"><summary>Las preguntas y lo que encontré</summary>
+<h4>¿Combinar indicadores acierta más?</h4>
+<p>Sí en este período. Ganó en siete semestres y empató en cuatro. Los seis indicadores son volumen, crecimiento, concentración, proyección, variabilidad y error histórico.</p>
+<h4>¿Y si los datos llegan con un mes de retraso?</h4>
+<p>Los aciertos bajan de 41 a 38. Al elegir por pasajeros se mantienen en 31.</p>
+<h4>¿Qué ruta estudiaría primero?</h4>
+<p>Con datos hasta noviembre de 2026, Santiago–Rapa Nui. Si quito la concentración del mercado, cae al octavo puesto y la primera es Santiago–Calama. Antes de recomendar Rapa Nui estudiaría si hay barreras para que entren otras aerolíneas.</p>
+<h4>¿Qué no puedo afirmar?</h4>
+<p>Que sean rutas rentables. Para eso faltan tarifas, costos y capacidad. Además, elegí los pesos después de explorar los datos, así que falta comprobar el criterio con semestres nuevos.</p>
+<h4>¿Cómo lo medí?</h4>
+<p>Reconstruí once decisiones, de mayo de 2021 a mayo de 2026, con la información hasta cada corte. Hay acierto cuando la variación de pasajeros de la ruta en los seis meses siguientes, frente a los mismos meses del año anterior, supera la nacional. El panel web es independiente del proyecto de Power BI, pendiente de prueba en Desktop.</p>
 <div class="links"><a href="aerometria/index.html#prediccion" target="_blank" rel="noopener">Comparar pronósticos ↗</a><a href="https://datos.gob.cl/dataset/trafico-aereo" target="_blank" rel="noopener">Fuente JAC ↗</a></div></details>
 </div></article>
 <article id="salud">
